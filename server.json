@@ -1,0 +1,26 @@
+{
+  "name": "com.signerscan/mcp",
+  "title": "SignerScan",
+  "description": "Real-time multi-chain EVM governance, proxy upgrade, Safe multisig, timelock, centralization risk, and USDT/USDC stablecoin blacklist MCP server across Ethereum, Arbitrum, Optimism, Base, and Polygon.",
+  "version": "2.0.0",
+  "websiteUrl": "https://signerscan.com",
+  "documentationUrl": "https://signerscan.com/docs/mcp",
+  "repository": {
+    "url": "https://github.com/benkelaya/signerscan-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.signerscan.com/mcp"
+    }
+  ],
+  "authentication": {
+    "type": "oauth2.1",
+    "pkce": "S256",
+    "dynamicClientRegistration": "https://mcp.signerscan.com/oauth/register",
+    "protectedResourceMetadata": "https://mcp.signerscan.com/.well-known/oauth-protected-resource",
+    "authorizationServerMetadata": "https://mcp.signerscan.com/.well-known/oauth-authorization-server",
+    "scopes": ["signerscan:read", "alerts:write"]
+  }
+}

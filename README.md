@@ -3,6 +3,7 @@
 [![SignerScan Aave](https://api.signerscan.com/badge/protocol/aave.svg)](https://signerscan.com/protocol/aave)
 [![SignerScan Tether USDT](https://api.signerscan.com/badge/protocol/tether-usdt.svg)](https://signerscan.com/protocol/tether-usdt)
 [![SignerScan Circle USDC](https://api.signerscan.com/badge/protocol/circle-usdc.svg)](https://signerscan.com/protocol/circle-usdc)
+[![M8ven Trust](https://m8ven.ai/badge/mcp/benkelaya/signerscan-mcp)](https://m8ven.ai/mcp/benkelaya/signerscan-mcp?s=readme)
 
 Official **Model Context Protocol (MCP)** server for **[SignerScan](https://signerscan.com)** — a real-time multi-chain EVM governance, smart contract integrity, and stablecoin blacklist observatory across **Ethereum, Arbitrum, Optimism, Base, and Polygon**.
 
